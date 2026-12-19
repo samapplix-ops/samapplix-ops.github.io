@@ -33,6 +33,10 @@ They change when an app changes what it does:
 
 A changed policy should say when it changed.
 
+Pet Health Log / Libretto Personale Cane Gatto has its own pages, because it is an adult
+utility and not one of the four children's apps: `pethealth.html` and `pethealth-privacy.html`.
+The general `privacy.html` stays the children's policy and is not rewritten for this app.
+
 ## Kept on purpose
 
 - **Nothing is loaded from anywhere else.** No cookies, no analytics, and the two typefaces -
